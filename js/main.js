@@ -59,7 +59,7 @@ function chrome() {
   document.body.insertAdjacentHTML('beforeend', `
     <footer><div class="wrap">
       <div class="foot-grid">
-        <div><a class="brand" href="index.html"><img class="logo-l" src="assets/logo-color.png" alt="DARI"><img class="logo-d" src="assets/logo-white.png" alt="DARI"><span>DARI</span></a>
+        <div><a class="brand brand-foot" href="index.html" aria-label="DARI home"><img class="logo-l" src="assets/logo-color.png" alt="DARI"><img class="logo-d" src="assets/logo-white.png" alt="DARI"></a>
           <p>Home services, an AI home assistant and a community marketplace for Bahrain, in one app.</p></div>
         <div><h5>Company</h5><ul><li><a href="about.html">About us</a></li><li><a href="services.html">Services</a></li><li><a href="features.html">Features</a></li></ul></div>
         <div><h5>Product</h5><ul><li><a href="demo.html">Live demo</a></li><li><a href="services.html#providers">For providers</a></li><li><a href="services.html#marketplace">Marketplace</a></li></ul></div>
