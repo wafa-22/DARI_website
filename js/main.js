@@ -9,7 +9,7 @@ const CONFIG = {
   email: 'info@dari-bh.com',
   team: [
     { name: 'Wafa Alsoufi',   role: 'Project Manager · Backend Engineer · UI/UX Designer', linkedin: 'https://www.linkedin.com/in/wafa-alsoufi-1aaaa8364', photo: '' },
-    { name: 'Shahed Yaser',   role: 'Mobile Developer · Customer App',                     linkedin: 'https://www.linkedin.com/in/shahad-s-03b07b317', photo: '' },
+    { name: 'Shahad Yaser',   role: 'Mobile Developer · Customer App',                     linkedin: 'https://www.linkedin.com/in/shahad-s-03b07b317', photo: '' },
     { name: 'Rayan Mahmood',  role: 'Mobile Developer · Provider App',                     linkedin: 'https://www.linkedin.com/in/rayan-mahmood-222b16260', photo: '' },
     { name: 'Fatima Isa',     role: 'AI Engineer · Admin Dashboard',                       linkedin: 'https://www.linkedin.com/in/fatema-husain-52600b431', photo: '' }
   ]
