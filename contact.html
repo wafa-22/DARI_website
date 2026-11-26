@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact Us | DARI</title>
+<meta name="description" content="Contact the DARI team: email, contact form and LinkedIn.">
+<meta name="theme-color" content="#041615"><link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main>
+
+<section class="page-hero" id="intro">
+  <div class="wrap">
+    <div class="crumbs rv"><a href="index.html">Home</a> / Contact</div>
+    <h1 class="h-xl rv d1">Let's <span class="accent-word">talk</span>.</h1>
+    <p class="lead rv d2">Questions, partnerships, joining as a provider or investing in DARI: send us a message and our team will get back to you.</p>
+  </div>
+</section>
+
+<section id="form" style="padding-top:10px">
+  <div class="wrap contact-grid">
+    <div class="card rv">
+      <h3 style="margin-top:0">Reach us directly</h3>
+      <div class="info-row"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M22 7l-10 6L2 7"/></svg></div><div><b><a href="mailto:info@dari-bh.com">info@dari-bh.com</a></b><span>We reply within 1 to 2 working days</span></div></div>
+      <div class="info-row"><div class="ico gold"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.1-7-11a7 7 0 0114 0c0 4.9-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div><div><b>Kingdom of Bahrain</b><span>Serving all governorates</span></div></div>
+      <h3 style="margin-top:28px">Our team on LinkedIn</h3>
+      <div id="teamLinks"></div>
+    </div>
+
+    <div class="card rv d1">
+      <h3 style="margin-top:0">Send us a message</h3>
+      <form id="contactForm" style="margin-top:18px">
+        <div class="row2">
+          <div class="field"><label for="f-name">Full name</label><input id="f-name" name="name" required autocomplete="name" placeholder="Your name"></div>
+          <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" required autocomplete="email" placeholder="you@example.com"></div>
+        </div>
+        <div class="field"><label for="f-topic">I am interested in</label>
+          <select id="f-topic" name="topic">
+            <option>General question</option><option>Joining as a service provider</option><option>Partnership or investment</option><option>Support with the app</option><option>Media</option>
+          </select></div>
+        <div class="field"><label for="f-msg">Message</label><textarea id="f-msg" name="message" required placeholder="How can we help?"></textarea></div>
+        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+        <div id="formMsg" class="form-msg" role="status" aria-live="polite"></div>
+        <button class="btn btn-primary" type="submit" style="justify-self:start"><span>Send message</span><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+<script src="js/main.js"></script>
+</body>
+</html>
